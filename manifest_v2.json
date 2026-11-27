@@ -1,0 +1,202 @@
+{
+  "item": {
+    "id": "io.github.o_o1112.bandlevel",
+    "restype": "quick_app",
+    "name": "腕上水平仪",
+    "description": "采用 iOS 经典极简黑／白双主题设计的腕上水平仪，无需配套插件，纯本地利用手表手环内置三轴传感器实时测量平面气泡与侧边倾角。支持一键归零抵消表背凸起误差、锁定读数、±0.5° 水平翠绿轻震提醒，以及测量保持常亮和传感器轴向反转校准，提供全系列圆表、方表与跑道屏专属适配包。",
+    "preview": [
+      "media/02_cover.png",
+      "media/03_preview_1.png",
+      "media/04_preview_2.png",
+      "media/05_preview_3.png"
+    ],
+    "icon": "media/logo.png",
+    "cover": "media/astrobox_cover.png",
+    "author": [
+      {
+        "name": "bandbbs_1803777",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.0.0",
+      "file_name": "downloads/3_RedmiWatch4-5__bandlevel.rpk",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "v1.0.0（versionCode 1）首发：\n- 采用 iOS 经典极简黑 / 极简白双主题切换，到达水平进入容差自动亮起翠绿＋轻震提示；\n- 内置「平面」2D 双轴气泡准星与「倾角」1D 侧边大字读数双模式，EMA 低通滤波稳定不抖动；\n- 校准修正默认 X 轴重力投影方向，左右倾斜时气泡移动与倾斜读数方向与真实物理方位完全一致；\n- 新增全系列专属分包（Band Pro / Band 9-11 跑道屏 / REDMI Watch 方表 / Watch S3-S4 圆表），支持归零、锁定、±0.5°/1.0°/2.0° 容差、测量常亮与设置内轴向反转开关。"
+        }
+      ]
+    },
+    "xmrw5xring": {
+      "version": "1.0.0",
+      "file_name": "downloads/3_RedmiWatch4-5__bandlevel.rpk",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "v1.0.0（versionCode 1）首发：\n- 采用 iOS 经典极简黑 / 极简白双主题切换，到达水平进入容差自动亮起翠绿＋轻震提示；\n- 内置「平面」2D 双轴气泡准星与「倾角」1D 侧边大字读数双模式，EMA 低通滤波稳定不抖动；\n- 校准修正默认 X 轴重力投影方向，左右倾斜时气泡移动与倾斜读数方向与真实物理方位完全一致；\n- 新增全系列专属分包（Band Pro / Band 9-11 跑道屏 / REDMI Watch 方表 / Watch S3-S4 圆表），支持归零、锁定、±0.5°/1.0°/2.0° 容差、测量常亮与设置内轴向反转开关。"
+        }
+      ]
+    },
+    "xmrw6": {
+      "version": "1.0.0",
+      "file_name": "downloads/3_RedmiWatch4-5__bandlevel.rpk",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "v1.0.0（versionCode 1）首发：\n- 采用 iOS 经典极简黑 / 极简白双主题切换，到达水平进入容差自动亮起翠绿＋轻震提示；\n- 内置「平面」2D 双轴气泡准星与「倾角」1D 侧边大字读数双模式，EMA 低通滤波稳定不抖动；\n- 校准修正默认 X 轴重力投影方向，左右倾斜时气泡移动与倾斜读数方向与真实物理方位完全一致；\n- 新增全系列专属分包（Band Pro / Band 9-11 跑道屏 / REDMI Watch 方表 / Watch S3-S4 圆表），支持归零、锁定、±0.5°/1.0°/2.0° 容差、测量常亮与设置内轴向反转开关。"
+        }
+      ]
+    },
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "downloads/2_Band9-10-11__bandlevel.rpk",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "v1.0.0（versionCode 1）首发：\n- 采用 iOS 经典极简黑 / 极简白双主题切换，到达水平进入容差自动亮起翠绿＋轻震提示；\n- 内置「平面」2D 双轴气泡准星与「倾角」1D 侧边大字读数双模式，EMA 低通滤波稳定不抖动；\n- 校准修正默认 X 轴重力投影方向，左右倾斜时气泡移动与倾斜读数方向与真实物理方位完全一致；\n- 新增全系列专属分包（Band Pro / Band 9-11 跑道屏 / REDMI Watch 方表 / Watch S3-S4 圆表），支持归零、锁定、±0.5°/1.0°/2.0° 容差、测量常亮与设置内轴向反转开关。"
+        }
+      ]
+    },
+    "xmb10nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/2_Band9-10-11__bandlevel.rpk",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "v1.0.0（versionCode 1）首发：\n- 采用 iOS 经典极简黑 / 极简白双主题切换，到达水平进入容差自动亮起翠绿＋轻震提示；\n- 内置「平面」2D 双轴气泡准星与「倾角」1D 侧边大字读数双模式，EMA 低通滤波稳定不抖动；\n- 校准修正默认 X 轴重力投影方向，左右倾斜时气泡移动与倾斜读数方向与真实物理方位完全一致；\n- 新增全系列专属分包（Band Pro / Band 9-11 跑道屏 / REDMI Watch 方表 / Watch S3-S4 圆表），支持归零、锁定、±0.5°/1.0°/2.0° 容差、测量常亮与设置内轴向反转开关。"
+        }
+      ]
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/1_Band9Pro-10Pro-8Pro__bandlevel.rpk",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "v1.0.0（versionCode 1）首发：\n- 采用 iOS 经典极简黑 / 极简白双主题切换，到达水平进入容差自动亮起翠绿＋轻震提示；\n- 内置「平面」2D 双轴气泡准星与「倾角」1D 侧边大字读数双模式，EMA 低通滤波稳定不抖动；\n- 校准修正默认 X 轴重力投影方向，左右倾斜时气泡移动与倾斜读数方向与真实物理方位完全一致；\n- 新增全系列专属分包（Band Pro / Band 9-11 跑道屏 / REDMI Watch 方表 / Watch S3-S4 圆表），支持归零、锁定、±0.5°/1.0°/2.0° 容差、测量常亮与设置内轴向反转开关。"
+        }
+      ]
+    },
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "downloads/2_Band9-10-11__bandlevel.rpk",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "v1.0.0（versionCode 1）首发：\n- 采用 iOS 经典极简黑 / 极简白双主题切换，到达水平进入容差自动亮起翠绿＋轻震提示；\n- 内置「平面」2D 双轴气泡准星与「倾角」1D 侧边大字读数双模式，EMA 低通滤波稳定不抖动；\n- 校准修正默认 X 轴重力投影方向，左右倾斜时气泡移动与倾斜读数方向与真实物理方位完全一致；\n- 新增全系列专属分包（Band Pro / Band 9-11 跑道屏 / REDMI Watch 方表 / Watch S3-S4 圆表），支持归零、锁定、±0.5°/1.0°/2.0° 容差、测量常亮与设置内轴向反转开关。"
+        }
+      ]
+    },
+    "xmb11nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/2_Band9-10-11__bandlevel.rpk",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "v1.0.0（versionCode 1）首发：\n- 采用 iOS 经典极简黑 / 极简白双主题切换，到达水平进入容差自动亮起翠绿＋轻震提示；\n- 内置「平面」2D 双轴气泡准星与「倾角」1D 侧边大字读数双模式，EMA 低通滤波稳定不抖动；\n- 校准修正默认 X 轴重力投影方向，左右倾斜时气泡移动与倾斜读数方向与真实物理方位完全一致；\n- 新增全系列专属分包（Band Pro / Band 9-11 跑道屏 / REDMI Watch 方表 / Watch S3-S4 圆表），支持归零、锁定、±0.5°/1.0°/2.0° 容差、测量常亮与设置内轴向反转开关。"
+        }
+      ]
+    },
+    "xmb9": {
+      "version": "1.0.0",
+      "file_name": "downloads/2_Band9-10-11__bandlevel.rpk",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "v1.0.0（versionCode 1）首发：\n- 采用 iOS 经典极简黑 / 极简白双主题切换，到达水平进入容差自动亮起翠绿＋轻震提示；\n- 内置「平面」2D 双轴气泡准星与「倾角」1D 侧边大字读数双模式，EMA 低通滤波稳定不抖动；\n- 校准修正默认 X 轴重力投影方向，左右倾斜时气泡移动与倾斜读数方向与真实物理方位完全一致；\n- 新增全系列专属分包（Band Pro / Band 9-11 跑道屏 / REDMI Watch 方表 / Watch S3-S4 圆表），支持归零、锁定、±0.5°/1.0°/2.0° 容差、测量常亮与设置内轴向反转开关。"
+        }
+      ]
+    },
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/1_Band9Pro-10Pro-8Pro__bandlevel.rpk",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "v1.0.0（versionCode 1）首发：\n- 采用 iOS 经典极简黑 / 极简白双主题切换，到达水平进入容差自动亮起翠绿＋轻震提示；\n- 内置「平面」2D 双轴气泡准星与「倾角」1D 侧边大字读数双模式，EMA 低通滤波稳定不抖动；\n- 校准修正默认 X 轴重力投影方向，左右倾斜时气泡移动与倾斜读数方向与真实物理方位完全一致；\n- 新增全系列专属分包（Band Pro / Band 9-11 跑道屏 / REDMI Watch 方表 / Watch S3-S4 圆表），支持归零、锁定、±0.5°/1.0°/2.0° 容差、测量常亮与设置内轴向反转开关。"
+        }
+      ]
+    },
+    "xmws3": {
+      "version": "1.0.0",
+      "file_name": "downloads/4_WatchS3-S4__bandlevel.rpk",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "v1.0.0（versionCode 1）首发：\n- 采用 iOS 经典极简黑 / 极简白双主题切换，到达水平进入容差自动亮起翠绿＋轻震提示；\n- 内置「平面」2D 双轴气泡准星与「倾角」1D 侧边大字读数双模式，EMA 低通滤波稳定不抖动；\n- 校准修正默认 X 轴重力投影方向，左右倾斜时气泡移动与倾斜读数方向与真实物理方位完全一致；\n- 新增全系列专属分包（Band Pro / Band 9-11 跑道屏 / REDMI Watch 方表 / Watch S3-S4 圆表），支持归零、锁定、±0.5°/1.0°/2.0° 容差、测量常亮与设置内轴向反转开关。"
+        }
+      ]
+    },
+    "xmws4xring": {
+      "version": "1.0.0",
+      "file_name": "downloads/4_WatchS3-S4__bandlevel.rpk",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "v1.0.0（versionCode 1）首发：\n- 采用 iOS 经典极简黑 / 极简白双主题切换，到达水平进入容差自动亮起翠绿＋轻震提示；\n- 内置「平面」2D 双轴气泡准星与「倾角」1D 侧边大字读数双模式，EMA 低通滤波稳定不抖动；\n- 校准修正默认 X 轴重力投影方向，左右倾斜时气泡移动与倾斜读数方向与真实物理方位完全一致；\n- 新增全系列专属分包（Band Pro / Band 9-11 跑道屏 / REDMI Watch 方表 / Watch S3-S4 圆表），支持归零、锁定、±0.5°/1.0°/2.0° 容差、测量常亮与设置内轴向反转开关。"
+        }
+      ]
+    },
+    "xmws441": {
+      "version": "1.0.0",
+      "file_name": "downloads/4_WatchS3-S4__bandlevel.rpk",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "v1.0.0（versionCode 1）首发：\n- 采用 iOS 经典极简黑 / 极简白双主题切换，到达水平进入容差自动亮起翠绿＋轻震提示；\n- 内置「平面」2D 双轴气泡准星与「倾角」1D 侧边大字读数双模式，EMA 低通滤波稳定不抖动；\n- 校准修正默认 X 轴重力投影方向，左右倾斜时气泡移动与倾斜读数方向与真实物理方位完全一致；\n- 新增全系列专属分包（Band Pro / Band 9-11 跑道屏 / REDMI Watch 方表 / Watch S3-S4 圆表），支持归零、锁定、±0.5°/1.0°/2.0° 容差、测量常亮与设置内轴向反转开关。"
+        }
+      ]
+    },
+    "xmws4": {
+      "version": "1.0.0",
+      "file_name": "downloads/4_WatchS3-S4__bandlevel.rpk",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "v1.0.0（versionCode 1）首发：\n- 采用 iOS 经典极简黑 / 极简白双主题切换，到达水平进入容差自动亮起翠绿＋轻震提示；\n- 内置「平面」2D 双轴气泡准星与「倾角」1D 侧边大字读数双模式，EMA 低通滤波稳定不抖动；\n- 校准修正默认 X 轴重力投影方向，左右倾斜时气泡移动与倾斜读数方向与真实物理方位完全一致；\n- 新增全系列专属分包（Band Pro / Band 9-11 跑道屏 / REDMI Watch 方表 / Watch S3-S4 圆表），支持归零、锁定、±0.5°/1.0°/2.0° 容差、测量常亮与设置内轴向反转开关。"
+        }
+      ]
+    },
+    "xmws541": {
+      "version": "1.0.0",
+      "file_name": "downloads/4_WatchS3-S4__bandlevel.rpk",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "v1.0.0（versionCode 1）首发：\n- 采用 iOS 经典极简黑 / 极简白双主题切换，到达水平进入容差自动亮起翠绿＋轻震提示；\n- 内置「平面」2D 双轴气泡准星与「倾角」1D 侧边大字读数双模式，EMA 低通滤波稳定不抖动；\n- 校准修正默认 X 轴重力投影方向，左右倾斜时气泡移动与倾斜读数方向与真实物理方位完全一致；\n- 新增全系列专属分包（Band Pro / Band 9-11 跑道屏 / REDMI Watch 方表 / Watch S3-S4 圆表），支持归零、锁定、±0.5°/1.0°/2.0° 容差、测量常亮与设置内轴向反转开关。"
+        }
+      ]
+    },
+    "xmws5": {
+      "version": "1.0.0",
+      "file_name": "downloads/4_WatchS3-S4__bandlevel.rpk",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "v1.0.0（versionCode 1）首发：\n- 采用 iOS 经典极简黑 / 极简白双主题切换，到达水平进入容差自动亮起翠绿＋轻震提示；\n- 内置「平面」2D 双轴气泡准星与「倾角」1D 侧边大字读数双模式，EMA 低通滤波稳定不抖动；\n- 校准修正默认 X 轴重力投影方向，左右倾斜时气泡移动与倾斜读数方向与真实物理方位完全一致；\n- 新增全系列专属分包（Band Pro / Band 9-11 跑道屏 / REDMI Watch 方表 / Watch S3-S4 圆表），支持归零、锁定、±0.5°/1.0°/2.0° 容差、测量常亮与设置内轴向反转开关。"
+        }
+      ]
+    }
+  },
+  "ext": {}
+}
