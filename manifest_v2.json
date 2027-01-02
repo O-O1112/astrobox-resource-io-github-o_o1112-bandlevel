@@ -5,11 +5,10 @@
     "name": "腕上水平仪",
     "description": "运行在小米手环与小米／红米手表上的高对比腕上水平仪，纯本地三轴传感器实时运算。\n\n主要功能\n- 腕上 6 姿态自动识别：平放与直立、侧靠表带自动切换，侧立即可当作直立水平尺\n- 四大测量模式：智能自动 / 平面气泡 / 双管水准（主水平轨 + 前后垂偏辅轨） / 专业倾角\n- 多基准与多单位：支持 0° / 45° / 90° 参考基准，支持角度（°）、坡度（%）与坡比（1:N）\n- 盲测震动与延迟锁定：支持到达轻震 / 盲测脉冲与 2 秒延迟锁定，靠墙单手读数更从容\n- 全系列字号放大与分组设置：Pro、跑道屏、红米方表与小米圆表独立精调排版",
     "preview": [
-      "media/astrobox_cover.jpg",
       "media/astrobox_preview_1.png",
       "media/astrobox_preview_2.png",
       "media/astrobox_preview_3.png",
-      "media/disclaimer.jpg"
+      "media/disclaimer.png"
     ],
     "icon": "media/logo_192x192_circle.png",
     "cover": "media/astrobox_cover.jpg",
